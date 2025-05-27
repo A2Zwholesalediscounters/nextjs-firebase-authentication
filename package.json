@@ -48,7 +48,7 @@
     "class-validator": "0.11.1",
     "dotenv": "8.2.0",
     "file-saver": "2.0.2",
-    "firebase": "7.11.0",
+    "firebase": "10.9.0",
     "firebase-admin": "8.10.0",
     "graphql": "14.6.0",
     "graphql-middleware": "4.0.2",
